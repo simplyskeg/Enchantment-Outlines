@@ -58,24 +58,6 @@
           "pivotZ": 0.0
         }
       }
-    },
-    "minecraft:copper_sword": {
-      "armKind": "SWORD"
-    },
-    "minecraft:iron_sword": {
-      "armKind": "SWORD"
-    },
-    "minecraft:wooden_sword": {
-      "armKind": "SWORD"
-    },
-    "minecraft:stone_sword": {
-      "armKind": "SWORD"
-    },
-    "minecraft:diamond_sword": {
-      "armKind": "SWORD"
-    },
-    "minecraft:netherite_sword": {
-      "armKind": "SWORD"
     }
   }
 }
